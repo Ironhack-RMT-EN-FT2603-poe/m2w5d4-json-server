@@ -1,0 +1,14 @@
+{
+  "projects": [
+    {
+      "title": "my project",
+      "description": "project for testing the data",
+      "id": "ABCD"
+    },
+    {
+      "title": "anothe rproject",
+      "description": "another project for testing the data",
+      "id": "ABCF"
+    }
+  ]
+}

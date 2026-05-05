@@ -1,0 +1,120 @@
+{
+  "companies": [
+    {
+      "id": "1234",
+      "name": "Sony",
+      "location": "Japan",
+      "yearFounded": 1940
+    },
+    {
+      "id": "2345",
+      "name": "Microsoft",
+      "location": "US",
+      "yearFounded": 1970
+    },
+    {
+      "id": "3456",
+      "name": "Nintendo",
+      "location": "Japan",
+      "yearFounded": 1889
+    },
+    {
+      "id": "4567",
+      "name": "Rockstar Games",
+      "location": "US",
+      "yearFounded": 1998
+    },
+    {
+      "id": "5678",
+      "name": "Ubisoft",
+      "location": "France",
+      "yearFounded": 1986
+    }
+  ],
+  "games": [
+    {
+      "id": "abcd",
+      "title": "Death Stranding",
+      "category": "adventure",
+      "rating": 7,
+      "companyId": "1234"
+    },
+    {
+      "title": "Sea Of Thieves",
+      "category": "adventure",
+      "rating": 9,
+      "companyId": "2345",
+      "id": "bcde"
+    },
+    {
+      "id": "cdef",
+      "title": "The Legend of Zelda: Breath of the Wild",
+      "category": "adventure",
+      "rating": null,
+      "companyId": "3456"
+    },
+    {
+      "id": "def0",
+      "title": "Super Mario Odyssey",
+      "category": "platformer",
+      "rating": null,
+      "companyId": "3456"
+    },
+    {
+      "id": "ef01",
+      "title": "Grand Theft Auto V",
+      "category": "action",
+      "rating": null,
+      "companyId": "4567"
+    },
+    {
+      "id": "f012",
+      "title": "Red Dead Redemption 2",
+      "category": "action",
+      "rating": null,
+      "companyId": "4567"
+    },
+    {
+      "id": "0123",
+      "title": "Assassin's Creed Valhalla",
+      "category": "action",
+      "rating": null,
+      "companyId": "5678"
+    },
+    {
+      "id": "1235",
+      "title": "Far Cry 6",
+      "category": "action",
+      "rating": null,
+      "companyId": "5678"
+    },
+    {
+      "id": "2346",
+      "title": "The Last of Us Part II",
+      "category": "adventure",
+      "rating": null,
+      "companyId": "1234"
+    },
+    {
+      "id": "3457",
+      "title": "Halo Infinite",
+      "category": "shooter",
+      "rating": null,
+      "companyId": "2345"
+    },
+    {
+      "id": "4568",
+      "title": "Marvel's Spider-Man 2",
+      "category": "action",
+      "rating": null,
+      "companyId": "1234"
+    },
+    {
+      "title": "Assasin's Creed 4: Black Flag",
+      "category": "action",
+      "rating": null,
+      "companyId": "5678",
+      "id": "o2az4cE"
+    }
+  ]
+}
